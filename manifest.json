@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "QuickMark: Clean Webpage to Markdown",
+  "short_name": "QuickMark",
+  "version": "1.0.0",
+  "description": "Copy any article or selected text as clean Markdown, without ads, menus or clutter.",
+  "permissions": ["activeTab", "scripting", "contextMenus", "clipboardWrite"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "QuickMark: Copy as Markdown",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "minimum_chrome_version": "102"
+}

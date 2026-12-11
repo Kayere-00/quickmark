@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickMark</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <img src="icons/icon48.png" alt="" class="logo" width="32" height="32">
+      <div>
+        <h1 class="title">QuickMark</h1>
+        <p class="subtitle">Clean webpage to Markdown</p>
+      </div>
+    </header>
+
+    <section class="actions">
+      <button id="btn-article" class="btn btn-primary" type="button">
+        <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm8 1.5V8h4.5L14 3.5zM8 12h8v1.6H8V12zm0 3.4h8V17H8v-1.6zm0-6.8h4v1.6H8V8.6z"/></svg>
+        <span>Copy Full Article as Markdown</span>
+      </button>
+
+      <button id="btn-selection" class="btn btn-secondary" type="button">
+        <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v2H4V5zm0 4h10v2H4V9zm0 4h16v2H4v-2zm0 4h10v2H4v-2zm14-6 4 4-4 4v-3h-3v-2h3v-3z"/></svg>
+        <span>Copy Selected Text as Markdown</span>
+      </button>
+      <p id="selection-hint" class="hint" hidden>Tip: highlight text on the page first.</p>
+    </section>
+
+    <label class="toggle">
+      <span class="toggle-label">Include Page Title &amp; Source URL at top</span>
+      <input id="toggle-header" type="checkbox" role="switch" checked>
+      <span class="switch" aria-hidden="true"></span>
+    </label>
+
+    <div id="status" class="status" role="status" aria-live="polite" hidden></div>
+
+    <section id="result" class="result" hidden>
+      <div class="stats">
+        <span><strong id="stat-words">0</strong> words</span>
+        <span class="dot" aria-hidden="true">•</span>
+        <span><strong id="stat-chars">0</strong> characters</span>
+      </div>
+      <pre id="preview" class="preview" tabindex="0" aria-label="Markdown preview"></pre>
+    </section>
+
+    <footer class="footer">Tip: right-click selected text → <em>Copy selection as Markdown</em></footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
